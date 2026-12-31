@@ -57,8 +57,8 @@ To run the tests, use `npm test` in either folder. The backend also has `npm run
 
 ## Who made it
 
-Started by **Hayk Baroyan** and **[sardarhrant](https://github.com/sardarhrant)**. According to the
+Started by **Hayk Baroyan** and **[Hrant](https://github.com/sardarhrant)**. According to the
 commit history:
 
-- **sardarhrant:** the backend setup, including Swagger.
+- **Hrant:** the backend setup, including Swagger.
 - **Hayk:** the frontend setup and this README.
